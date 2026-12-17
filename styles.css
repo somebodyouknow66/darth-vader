@@ -3,11 +3,11 @@
 
 @keyframes flicker {
     0%, 19%, 21%, 25%, 58%, 100% {
-   color: #aa1818;
+   color: #000000;
   text-shadow:
-    0 0 6px #a81111,
-    0 0 18px #ad1111,
-    0 0 40px #cc0b0b;
+    0 0 4px #f71919,
+    0 0 16px #ad1a1a70,
+    0 0 20px #ca1414;
     }
 
     20%, 24%, 55% {
