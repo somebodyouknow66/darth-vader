@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+
+
+@keyframes flicker {
+    0%, 19%, 21%, 25%, 58%, 100% {
+   color: #aa1818;
+  text-shadow:
+    0 0 6px #a81111,
+    0 0 18px #ad1111,
+    0 0 40px #cc0b0b;
+    }
+
+    20%, 24%, 55% {
+        color: rgb(108, 9, 9);
+        text-shadow: none;
+    }
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-box {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(images/background.jpg);
+    color: white;
+    font-family: 'Newsreader', serif;
+    position: relative;
+    background-size: cover;
+    overflow: hidden;
+
+}
+
+img {
+    width: 80%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    z-index: 2;
+}
+
+.text-box{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    inset: 0;
+}
+
+.headline {
+    font-size: 65px;
+    text-align: center;
+   
+}
+
+.red-flick {
+    color: #ec0b0b;
+   animation: flicker 3s infinite alternate;
+}
